@@ -1,0 +1,14 @@
+C:\Users\user\OneDrive\Desktop\math\bin\Debug\net10.0\math.exe
+C:\Users\user\OneDrive\Desktop\math\bin\Debug\net10.0\math.deps.json
+C:\Users\user\OneDrive\Desktop\math\bin\Debug\net10.0\math.runtimeconfig.json
+C:\Users\user\OneDrive\Desktop\math\bin\Debug\net10.0\math.dll
+C:\Users\user\OneDrive\Desktop\math\bin\Debug\net10.0\math.pdb
+C:\Users\user\OneDrive\Desktop\math\obj\Debug\net10.0\math.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Desktop\math\obj\Debug\net10.0\math.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Desktop\math\obj\Debug\net10.0\math.AssemblyInfo.cs
+C:\Users\user\OneDrive\Desktop\math\obj\Debug\net10.0\math.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Desktop\math\obj\Debug\net10.0\math.dll
+C:\Users\user\OneDrive\Desktop\math\obj\Debug\net10.0\refint\math.dll
+C:\Users\user\OneDrive\Desktop\math\obj\Debug\net10.0\math.pdb
+C:\Users\user\OneDrive\Desktop\math\obj\Debug\net10.0\math.genruntimeconfig.cache
+C:\Users\user\OneDrive\Desktop\math\obj\Debug\net10.0\ref\math.dll
